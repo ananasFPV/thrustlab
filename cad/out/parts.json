@@ -1,0 +1,1557 @@
+{
+ "params": {
+  "rail_len": 260.0,
+  "rail_y": 50.0,
+  "foot_h": 8.0,
+  "cell_w": 12.7,
+  "cell_len": 80.0,
+  "clamp_len": 25.0,
+  "free_len": 30.0,
+  "housing_r": 21.0,
+  "housing_len": 50.0,
+  "shaft_d": 8.0,
+  "torque_arm": 40.0,
+  "plate_d": 60.0,
+  "slot_r_min": 4.5,
+  "slot_r_max": 17.0,
+  "prop_d": 177.8,
+  "box": [
+   95.0,
+   120.0,
+   52.0
+  ]
+ },
+ "axis_height": 171.0,
+ "parts": [
+  {
+   "name": "rail_right",
+   "color": "#c9ccd1",
+   "material": "alu_anod",
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "printed": false,
+   "group": "base",
+   "label": "Профіль 2020 (алюміній)",
+   "center": [
+    100.0,
+    -50.0,
+    18.0
+   ]
+  },
+  {
+   "name": "rail_left",
+   "color": "#c9ccd1",
+   "material": "alu_anod",
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "printed": false,
+   "group": "base",
+   "label": "Профіль 2020 (алюміній)",
+   "center": [
+    100.0,
+    50.0,
+    18.0
+   ]
+  },
+  {
+   "name": "foot_front",
+   "color": "#2b2e34",
+   "material": "petg_dark",
+   "explode": [
+    0,
+    0,
+    -25
+   ],
+   "printed": true,
+   "group": "base",
+   "label": "Передня опора (друк)",
+   "center": [
+    -15.0,
+    0.0,
+    4.0
+   ]
+  },
+  {
+   "name": "foot_rear",
+   "color": "#2b2e34",
+   "material": "petg_dark",
+   "explode": [
+    0,
+    0,
+    -25
+   ],
+   "printed": true,
+   "group": "base",
+   "label": "Задня опора (друк)",
+   "center": [
+    215.0,
+    0.0,
+    4.025485289570528
+   ]
+  },
+  {
+   "name": "rubber_pad_0L",
+   "color": "#151515",
+   "material": "rubber",
+   "explode": [
+    0,
+    0,
+    -42
+   ],
+   "printed": false,
+   "group": "base",
+   "label": null,
+   "center": [
+    -15.0,
+    -72.0,
+    -1.25
+   ]
+  },
+  {
+   "name": "rubber_pad_0R",
+   "color": "#151515",
+   "material": "rubber",
+   "explode": [
+    0,
+    0,
+    -42
+   ],
+   "printed": false,
+   "group": "base",
+   "label": null,
+   "center": [
+    -15.0,
+    72.0,
+    -1.25
+   ]
+  },
+  {
+   "name": "rubber_pad_1L",
+   "color": "#151515",
+   "material": "rubber",
+   "explode": [
+    0,
+    0,
+    -42
+   ],
+   "printed": false,
+   "group": "base",
+   "label": null,
+   "center": [
+    215.0,
+    -72.0,
+    -1.25
+   ]
+  },
+  {
+   "name": "rubber_pad_1R",
+   "color": "#151515",
+   "material": "rubber",
+   "explode": [
+    0,
+    0,
+    -42
+   ],
+   "printed": false,
+   "group": "base",
+   "label": null,
+   "center": [
+    215.0,
+    72.0,
+    -1.25
+   ]
+  },
+  {
+   "name": "pillar",
+   "color": "#e8560c",
+   "material": "petg_orange",
+   "explode": [
+    0,
+    0,
+    22
+   ],
+   "printed": true,
+   "group": "frame",
+   "label": "Стійка тензодатчика тяги (друк)",
+   "center": [
+    25.0,
+    0.0,
+    60.49980724048206
+   ]
+  },
+  {
+   "name": "screw_pillar_5L",
+   "color": "#1a1a1a",
+   "material": "black_oxide",
+   "explode": [
+    0,
+    0,
+    55
+   ],
+   "printed": false,
+   "group": "frame",
+   "label": null,
+   "center": [
+    5.0,
+    -50.0,
+    32.00018035818097
+   ]
+  },
+  {
+   "name": "screw_pillar_5R",
+   "color": "#1a1a1a",
+   "material": "black_oxide",
+   "explode": [
+    0,
+    0,
+    55
+   ],
+   "printed": false,
+   "group": "frame",
+   "label": null,
+   "center": [
+    5.0,
+    50.0,
+    32.00018035818097
+   ]
+  },
+  {
+   "name": "screw_pillar_45L",
+   "color": "#1a1a1a",
+   "material": "black_oxide",
+   "explode": [
+    0,
+    0,
+    55
+   ],
+   "printed": false,
+   "group": "frame",
+   "label": null,
+   "center": [
+    45.0,
+    -50.0,
+    32.00018035818097
+   ]
+  },
+  {
+   "name": "screw_pillar_45R",
+   "color": "#1a1a1a",
+   "material": "black_oxide",
+   "explode": [
+    0,
+    0,
+    55
+   ],
+   "printed": false,
+   "group": "frame",
+   "label": null,
+   "center": [
+    45.0,
+    50.0,
+    32.00018035818097
+   ]
+  },
+  {
+   "name": "thrust_cell",
+   "color": "#b8bcc2",
+   "material": "alu_raw",
+   "explode": [
+    0,
+    0,
+    50
+   ],
+   "printed": false,
+   "group": "sensor",
+   "label": "Тензодатчик тяги 5 кг",
+   "center": [
+    25.0,
+    4.440892098500626e-16,
+    103.0
+   ]
+  },
+  {
+   "name": "thrust_cell_gauge",
+   "color": "#f2f0e6",
+   "material": "silicone",
+   "explode": [
+    0,
+    0,
+    50
+   ],
+   "printed": false,
+   "group": "sensor",
+   "label": null,
+   "center": [
+    32.05,
+    0.0,
+    103.0
+   ]
+  },
+  {
+   "name": "screw_cell_bot_68",
+   "color": "#1a1a1a",
+   "material": "black_oxide",
+   "explode": [
+    -40,
+    0,
+    22
+   ],
+   "printed": false,
+   "group": "frame",
+   "label": null,
+   "center": [
+    18.4998468055718,
+    0.0,
+    68.0
+   ]
+  },
+  {
+   "name": "screw_cell_bot_83",
+   "color": "#1a1a1a",
+   "material": "black_oxide",
+   "explode": [
+    -40,
+    0,
+    22
+   ],
+   "printed": false,
+   "group": "frame",
+   "label": null,
+   "center": [
+    18.4998468055718,
+    0.0,
+    83.0
+   ]
+  },
+  {
+   "name": "carriage",
+   "color": "#e8560c",
+   "material": "petg_orange",
+   "explode": [
+    0,
+    0,
+    92
+   ],
+   "printed": true,
+   "group": "frame",
+   "label": "Каретка з корпусом підшипників (друк)",
+   "center": [
+    17.501871577265476,
+    13.198787109147062,
+    155.80193795171584
+   ]
+  },
+  {
+   "name": "screw_cell_top_123",
+   "color": "#1a1a1a",
+   "material": "black_oxide",
+   "explode": [
+    -40,
+    0,
+    92
+   ],
+   "printed": false,
+   "group": "frame",
+   "label": null,
+   "center": [
+    18.4998468055718,
+    0.0,
+    123.0
+   ]
+  },
+  {
+   "name": "screw_cell_top_138",
+   "color": "#1a1a1a",
+   "material": "black_oxide",
+   "explode": [
+    -40,
+    0,
+    92
+   ],
+   "printed": false,
+   "group": "frame",
+   "label": null,
+   "center": [
+    18.499846805571806,
+    0.0,
+    138.0
+   ]
+  },
+  {
+   "name": "bearing_front",
+   "color": "#d9dde2",
+   "material": "steel",
+   "explode": [
+    -22,
+    0,
+    92
+   ],
+   "printed": false,
+   "group": "cartridge",
+   "label": "Підшипник 608ZZ ×2",
+   "center": [
+    3.5,
+    0.0,
+    171.0
+   ]
+  },
+  {
+   "name": "bearing_rear",
+   "color": "#d9dde2",
+   "material": "steel",
+   "explode": [
+    22,
+    0,
+    92
+   ],
+   "printed": false,
+   "group": "cartridge",
+   "label": null,
+   "center": [
+    46.5,
+    0.0,
+    171.0
+   ]
+  },
+  {
+   "name": "shaft",
+   "color": "#e6e8eb",
+   "material": "chrome",
+   "explode": [
+    -36,
+    0,
+    92
+   ],
+   "printed": false,
+   "group": "cartridge",
+   "label": "Вал Ø8 (сталь)",
+   "center": [
+    20.999999999999996,
+    0.0001467491086057926,
+    170.99801783568512
+   ]
+  },
+  {
+   "name": "torque_arm",
+   "color": "#2b2e34",
+   "material": "petg_dark",
+   "explode": [
+    40,
+    0,
+    92
+   ],
+   "printed": true,
+   "group": "cartridge",
+   "label": "Важіль моменту (друк)",
+   "center": [
+    58.0,
+    18.998937481982576,
+    171.0005286942067
+   ]
+  },
+  {
+   "name": "torque_cell",
+   "color": "#b8bcc2",
+   "material": "alu_raw",
+   "explode": [
+    0,
+    38,
+    150
+   ],
+   "printed": false,
+   "group": "sensor",
+   "label": "Тензодатчик моменту 1 кг",
+   "center": [
+    25.0,
+    40.0,
+    159.65
+   ]
+  },
+  {
+   "name": "torque_cell_gauge",
+   "color": "#f2f0e6",
+   "material": "silicone",
+   "explode": [
+    0,
+    38,
+    150
+   ],
+   "printed": false,
+   "group": "sensor",
+   "label": null,
+   "center": [
+    25.0,
+    40.0,
+    152.60000000000002
+   ]
+  },
+  {
+   "name": "screw_tcell_-10",
+   "color": "#1a1a1a",
+   "material": "black_oxide",
+   "explode": [
+    0,
+    38,
+    112
+   ],
+   "printed": false,
+   "group": "cartridge",
+   "label": null,
+   "center": [
+    -10.0,
+    40.0,
+    150.29981964181906
+   ]
+  },
+  {
+   "name": "screw_tcell_5",
+   "color": "#1a1a1a",
+   "material": "black_oxide",
+   "explode": [
+    0,
+    38,
+    112
+   ],
+   "printed": false,
+   "group": "cartridge",
+   "label": null,
+   "center": [
+    5.0,
+    40.0,
+    150.29981964181906
+   ]
+  },
+  {
+   "name": "screw_arm_tip",
+   "color": "#1a1a1a",
+   "material": "black_oxide",
+   "explode": [
+    40,
+    0,
+    135
+   ],
+   "printed": false,
+   "group": "cartridge",
+   "label": null,
+   "center": [
+    60.0,
+    40.0,
+    170.00018035818096
+   ]
+  },
+  {
+   "name": "motor_plate",
+   "color": "#e8560c",
+   "material": "petg_orange",
+   "explode": [
+    -72,
+    0,
+    92
+   ],
+   "printed": true,
+   "group": "cartridge",
+   "label": "Універсальна плита мотора 9–32 мм (друк)",
+   "center": [
+    -14.502221281036778,
+    0.0,
+    171.0
+   ]
+  },
+  {
+   "name": "screw_motor_0",
+   "color": "#1a1a1a",
+   "material": "black_oxide",
+   "explode": [
+    -50,
+    0,
+    92
+   ],
+   "printed": false,
+   "group": "cartridge",
+   "label": null,
+   "center": [
+    -16.500135268635724,
+    6.717514421272201,
+    177.7175144212722
+   ]
+  },
+  {
+   "name": "screw_motor_1",
+   "color": "#1a1a1a",
+   "material": "black_oxide",
+   "explode": [
+    -50,
+    0,
+    92
+   ],
+   "printed": false,
+   "group": "cartridge",
+   "label": null,
+   "center": [
+    -16.500135268635724,
+    -6.7175144212722016,
+    177.7175144212722
+   ]
+  },
+  {
+   "name": "screw_motor_2",
+   "color": "#1a1a1a",
+   "material": "black_oxide",
+   "explode": [
+    -50,
+    0,
+    92
+   ],
+   "printed": false,
+   "group": "cartridge",
+   "label": null,
+   "center": [
+    -16.500135268635724,
+    -6.717514421272202,
+    164.2824855787278
+   ]
+  },
+  {
+   "name": "screw_motor_3",
+   "color": "#1a1a1a",
+   "material": "black_oxide",
+   "explode": [
+    -50,
+    0,
+    92
+   ],
+   "printed": false,
+   "group": "cartridge",
+   "label": null,
+   "center": [
+    -16.500135268635724,
+    6.717514421272199,
+    164.2824855787278
+   ]
+  },
+  {
+   "name": "motor_base",
+   "color": "#30333a",
+   "material": "alu_dark",
+   "explode": [
+    -115,
+    0,
+    92
+   ],
+   "printed": false,
+   "group": "motor",
+   "label": "Мотор (тестований)",
+   "center": [
+    -29.99925873663775,
+    0.0,
+    171.0
+   ]
+  },
+  {
+   "name": "motor_bell",
+   "color": "#202226",
+   "material": "alu_dark",
+   "explode": [
+    -115,
+    0,
+    92
+   ],
+   "printed": false,
+   "group": "motor",
+   "label": null,
+   "center": [
+    -42.5,
+    0.0,
+    171.0
+   ]
+  },
+  {
+   "name": "motor_stator",
+   "color": "#b87333",
+   "material": "copper",
+   "explode": [
+    -115,
+    0,
+    92
+   ],
+   "printed": false,
+   "group": "motor",
+   "label": null,
+   "center": [
+    -41.5,
+    -5.329070518200751e-15,
+    171.0
+   ]
+  },
+  {
+   "name": "motor_shaft",
+   "color": "#e6e8eb",
+   "material": "chrome",
+   "explode": [
+    -115,
+    0,
+    92
+   ],
+   "printed": false,
+   "group": "motor",
+   "label": null,
+   "center": [
+    -60.0,
+    0.0,
+    171.0
+   ]
+  },
+  {
+   "name": "motor_accent",
+   "color": "#1fb5c9",
+   "material": "alu_anod_color",
+   "explode": [
+    -115,
+    0,
+    92
+   ],
+   "printed": false,
+   "group": "motor",
+   "label": null,
+   "center": [
+    -43.0,
+    0.0,
+    171.0
+   ]
+  },
+  {
+   "name": "propeller",
+   "color": "#39414d",
+   "material": "prop_plastic",
+   "explode": [
+    -155,
+    0,
+    92
+   ],
+   "printed": false,
+   "group": "motor",
+   "label": "Пропелер 7\" (тестований)",
+   "center": [
+    -61.77077017000805,
+    20.206464936109803,
+    171.6099321646958
+   ]
+  },
+  {
+   "name": "prop_nut",
+   "color": "#1fb5c9",
+   "material": "alu_anod_color",
+   "explode": [
+    -178,
+    0,
+    92
+   ],
+   "printed": false,
+   "group": "motor",
+   "label": null,
+   "center": [
+    -71.60087894920247,
+    4.440892098500626e-16,
+    171.0
+   ]
+  },
+  {
+   "name": "mlx_bracket",
+   "color": "#2b2e34",
+   "material": "petg_dark",
+   "explode": [
+    0,
+    0,
+    128
+   ],
+   "printed": true,
+   "group": "sensor",
+   "label": "Кронштейн ІЧ-термометра (друк)",
+   "center": [
+    -10.000534501627369,
+    0.0,
+    207.50053746083472
+   ]
+  },
+  {
+   "name": "mlx90614",
+   "color": "#cfd3d8",
+   "material": "steel",
+   "explode": [
+    0,
+    0,
+    146
+   ],
+   "printed": false,
+   "group": "sensor",
+   "label": "ІЧ-термометр MLX90614",
+   "center": [
+    -42.0,
+    -4.440892098500626e-16,
+    211.9503459229024
+   ]
+  },
+  {
+   "name": "accel_pcb",
+   "color": "#5a2d82",
+   "material": "pcb_purple",
+   "explode": [
+    0,
+    -30,
+    92
+   ],
+   "printed": false,
+   "group": "sensor",
+   "label": "Акселерометр ADXL345 (вібрація)",
+   "center": [
+    25.0,
+    -18.8,
+    129.0
+   ]
+  },
+  {
+   "name": "accel_chip",
+   "color": "#111111",
+   "material": "ic",
+   "explode": [
+    0,
+    -30,
+    92
+   ],
+   "printed": false,
+   "group": "sensor",
+   "label": null,
+   "center": [
+    25.0,
+    -20.1,
+    129.0
+   ]
+  },
+  {
+   "name": "esc_tray",
+   "color": "#2b2e34",
+   "material": "petg_dark",
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "printed": true,
+   "group": "power",
+   "label": "Площадка ESC (друк)",
+   "center": [
+    86.0,
+    -3.552713678800501e-15,
+    30.0
+   ]
+  },
+  {
+   "name": "esc",
+   "color": "#2f5fd0",
+   "material": "shrink",
+   "explode": [
+    0,
+    0,
+    28
+   ],
+   "printed": false,
+   "group": "power",
+   "label": "ESC 60 A (AM32, двонапрямний DShot)",
+   "center": [
+    86.0,
+    0.0,
+    36.0
+   ]
+  },
+  {
+   "name": "shunt_base",
+   "color": "#2a1d14",
+   "material": "bakelite",
+   "explode": [
+    0,
+    0,
+    32
+   ],
+   "printed": false,
+   "group": "power",
+   "label": "Шунт 100 A / 75 мВ",
+   "center": [
+    92.0,
+    37.0,
+    34.0
+   ]
+  },
+  {
+   "name": "shunt_terminals",
+   "color": "#c9a227",
+   "material": "brass",
+   "explode": [
+    0,
+    0,
+    32
+   ],
+   "printed": false,
+   "group": "power",
+   "label": null,
+   "center": [
+    92.0,
+    37.0,
+    41.0
+   ]
+  },
+  {
+   "name": "shunt_manganin",
+   "color": "#a8a8a0",
+   "material": "steel",
+   "explode": [
+    0,
+    0,
+    32
+   ],
+   "printed": false,
+   "group": "power",
+   "label": null,
+   "center": [
+    91.5,
+    37.0,
+    43.0
+   ]
+  },
+  {
+   "name": "capacitor",
+   "color": "#141414",
+   "material": "cap",
+   "explode": [
+    0,
+    0,
+    28
+   ],
+   "printed": false,
+   "group": "power",
+   "label": "Конденсатор low-ESR",
+   "center": [
+    81.0,
+    -28.0,
+    37.5
+   ]
+  },
+  {
+   "name": "capacitor_band",
+   "color": "#b0b4ba",
+   "material": "alu_raw",
+   "explode": [
+    0,
+    0,
+    28
+   ],
+   "printed": false,
+   "group": "power",
+   "label": null,
+   "center": [
+    72.0,
+    -28.0,
+    37.5
+   ]
+  },
+  {
+   "name": "ebox",
+   "color": "#2b2e34",
+   "material": "petg_dark",
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "printed": true,
+   "group": "electronics",
+   "label": "Корпус електроніки (друк)",
+   "center": [
+    167.49998526786402,
+    0.0,
+    54.0
+   ]
+  },
+  {
+   "name": "lid",
+   "color": "#e8560c",
+   "material": "petg_orange",
+   "explode": [
+    0,
+    0,
+    105
+   ],
+   "printed": true,
+   "group": "electronics",
+   "label": "Кришка з органами керування (друк)",
+   "center": [
+    167.5,
+    -7.105427357601002e-15,
+    82.03240334858651
+   ]
+  },
+  {
+   "name": "screw_lid_0",
+   "color": "#1a1a1a",
+   "material": "black_oxide",
+   "explode": [
+    0,
+    0,
+    140
+   ],
+   "printed": false,
+   "group": "electronics",
+   "label": null,
+   "center": [
+    127.0,
+    -53.0,
+    80.50013526863572
+   ]
+  },
+  {
+   "name": "screw_lid_1",
+   "color": "#1a1a1a",
+   "material": "black_oxide",
+   "explode": [
+    0,
+    0,
+    140
+   ],
+   "printed": false,
+   "group": "electronics",
+   "label": null,
+   "center": [
+    127.0,
+    53.0,
+    80.50013526863572
+   ]
+  },
+  {
+   "name": "screw_lid_2",
+   "color": "#1a1a1a",
+   "material": "black_oxide",
+   "explode": [
+    0,
+    0,
+    140
+   ],
+   "printed": false,
+   "group": "electronics",
+   "label": null,
+   "center": [
+    208.0,
+    -53.0,
+    80.50013526863572
+   ]
+  },
+  {
+   "name": "screw_lid_3",
+   "color": "#1a1a1a",
+   "material": "black_oxide",
+   "explode": [
+    0,
+    0,
+    140
+   ],
+   "printed": false,
+   "group": "electronics",
+   "label": null,
+   "center": [
+    208.0,
+    53.0,
+    80.50013526863572
+   ]
+  },
+  {
+   "name": "pcb_main",
+   "color": "#1d6b3a",
+   "material": "pcb_green",
+   "explode": [
+    0,
+    0,
+    52
+   ],
+   "printed": false,
+   "group": "electronics",
+   "label": "Плата: ESP32-S3 + 2×HX711 + INA226",
+   "center": [
+    167.5,
+    0.0,
+    38.8
+   ]
+  },
+  {
+   "name": "esp32_board",
+   "color": "#111318",
+   "material": "pcb_black",
+   "explode": [
+    0,
+    0,
+    52
+   ],
+   "printed": false,
+   "group": "electronics",
+   "label": "ESP32-S3 DevKit",
+   "center": [
+    166.5,
+    -27.0,
+    42.400000000000006
+   ]
+  },
+  {
+   "name": "esp32_can",
+   "color": "#c4c8cc",
+   "material": "steel",
+   "explode": [
+    0,
+    0,
+    52
+   ],
+   "printed": false,
+   "group": "electronics",
+   "label": null,
+   "center": [
+    143.0,
+    -27.0,
+    44.7
+   ]
+  },
+  {
+   "name": "esp32_headers",
+   "color": "#0d0d0d",
+   "material": "ic",
+   "explode": [
+    0,
+    0,
+    52
+   ],
+   "printed": false,
+   "group": "electronics",
+   "label": null,
+   "center": [
+    166.5,
+    -27.0,
+    40.6
+   ]
+  },
+  {
+   "name": "hx711_0",
+   "color": "#c0262d",
+   "material": "pcb_red",
+   "explode": [
+    0,
+    0,
+    52
+   ],
+   "printed": false,
+   "group": "electronics",
+   "label": "АЦП HX711 ×2 (80 Гц)",
+   "center": [
+    144.0,
+    6.0,
+    42.400000000000006
+   ]
+  },
+  {
+   "name": "hx711_chip_0",
+   "color": "#111111",
+   "material": "ic",
+   "explode": [
+    0,
+    0,
+    52
+   ],
+   "printed": false,
+   "group": "electronics",
+   "label": null,
+   "center": [
+    144.0,
+    6.0,
+    43.8
+   ]
+  },
+  {
+   "name": "hx711_1",
+   "color": "#c0262d",
+   "material": "pcb_red",
+   "explode": [
+    0,
+    0,
+    52
+   ],
+   "printed": false,
+   "group": "electronics",
+   "label": null,
+   "center": [
+    144.0,
+    28.0,
+    42.400000000000006
+   ]
+  },
+  {
+   "name": "hx711_chip_1",
+   "color": "#111111",
+   "material": "ic",
+   "explode": [
+    0,
+    0,
+    52
+   ],
+   "printed": false,
+   "group": "electronics",
+   "label": null,
+   "center": [
+    144.0,
+    28.0,
+    43.8
+   ]
+  },
+  {
+   "name": "ina226",
+   "color": "#5a2d82",
+   "material": "pcb_purple",
+   "explode": [
+    0,
+    0,
+    52
+   ],
+   "printed": false,
+   "group": "electronics",
+   "label": "INA226 (струм/напруга)",
+   "center": [
+    176.0,
+    16.0,
+    42.400000000000006
+   ]
+  },
+  {
+   "name": "buck",
+   "color": "#1b4fa8",
+   "material": "pcb_blue",
+   "explode": [
+    0,
+    0,
+    52
+   ],
+   "printed": false,
+   "group": "electronics",
+   "label": "DC-DC 5 В",
+   "center": [
+    198.0,
+    15.0,
+    42.400000000000006
+   ]
+  },
+  {
+   "name": "buck_coil",
+   "color": "#2a2a2a",
+   "material": "ic",
+   "explode": [
+    0,
+    0,
+    52
+   ],
+   "printed": false,
+   "group": "electronics",
+   "label": null,
+   "center": [
+    198.0,
+    18.0,
+    45.2
+   ]
+  },
+  {
+   "name": "oled_pcb",
+   "color": "#1b4fa8",
+   "material": "pcb_blue",
+   "explode": [
+    0,
+    0,
+    80
+   ],
+   "printed": false,
+   "group": "electronics",
+   "label": "Дисплей OLED 1.3\"",
+   "center": [
+    150.0,
+    -28.0,
+    77.6
+   ]
+  },
+  {
+   "name": "oled_glass",
+   "color": "#050608",
+   "material": "glass_dark",
+   "explode": [
+    0,
+    0,
+    80
+   ],
+   "printed": false,
+   "group": "electronics",
+   "label": null,
+   "center": [
+    150.0,
+    -29.0,
+    79.1
+   ]
+  },
+  {
+   "name": "encoder_knob",
+   "color": "#3a3d44",
+   "material": "alu_dark",
+   "explode": [
+    0,
+    0,
+    128
+   ],
+   "printed": false,
+   "group": "electronics",
+   "label": "Енкодер з кнопкою",
+   "center": [
+    150.0,
+    22.0,
+    91.74992526370829
+   ]
+  },
+  {
+   "name": "estop_ring",
+   "color": "#f2c200",
+   "material": "plastic_yellow",
+   "explode": [
+    0,
+    0,
+    128
+   ],
+   "printed": false,
+   "group": "electronics",
+   "label": "Аварійна кнопка STOP",
+   "center": [
+    190.0,
+    28.0,
+    88.0
+   ]
+  },
+  {
+   "name": "estop_dome",
+   "color": "#d01f1f",
+   "material": "plastic_red",
+   "explode": [
+    0,
+    0,
+    128
+   ],
+   "printed": false,
+   "group": "electronics",
+   "label": null,
+   "center": [
+    190.0,
+    28.0,
+    95.99416004675385
+   ]
+  },
+  {
+   "name": "arm_switch",
+   "color": "#d9dde2",
+   "material": "chrome",
+   "explode": [
+    0,
+    0,
+    128
+   ],
+   "printed": false,
+   "group": "electronics",
+   "label": "Ключ ARM (взведення)",
+   "center": [
+    190.0,
+    -28.07848041058397,
+    93.87965372643949
+   ]
+  },
+  {
+   "name": "xt60_in",
+   "color": "#f2c200",
+   "material": "plastic_yellow",
+   "explode": [
+    30,
+    0,
+    0
+   ],
+   "printed": false,
+   "group": "power",
+   "label": "Вхід живлення XT60 (2–6S)",
+   "center": [
+    222.0,
+    -20.0,
+    46.5
+   ]
+  },
+  {
+   "name": "wire_batt_0",
+   "color": "#c81e1e",
+   "material": "silicone_wire",
+   "explode": [
+    40,
+    0,
+    0
+   ],
+   "printed": false,
+   "group": "wires",
+   "label": null,
+   "center": [
+    258.36611632397427,
+    -31.536659616115628,
+    33.227502697437345
+   ]
+  },
+  {
+   "name": "wire_batt_1",
+   "color": "#151515",
+   "material": "silicone_wire",
+   "explode": [
+    40,
+    0,
+    0
+   ],
+   "printed": false,
+   "group": "wires",
+   "label": null,
+   "center": [
+    258.35286582011145,
+    -23.30735979131754,
+    33.311054541172844
+   ]
+  },
+  {
+   "name": "wire_esc_pwr_0",
+   "color": "#c81e1e",
+   "material": "silicone_wire",
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "printed": false,
+   "group": "wires",
+   "label": null,
+   "center": [
+    114.29763407643136,
+    3.2247846242504705,
+    41.00023795649655
+   ]
+  },
+  {
+   "name": "wire_esc_pwr_1",
+   "color": "#151515",
+   "material": "silicone_wire",
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "printed": false,
+   "group": "wires",
+   "label": null,
+   "center": [
+    114.29756632437065,
+    -3.224807019056613,
+    41.00016383153249
+   ]
+  },
+  {
+   "name": "wire_phase_0",
+   "color": "#1c1c1c",
+   "material": "silicone_wire",
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "printed": false,
+   "group": "wires",
+   "label": null,
+   "center": [
+    17.447927059857925,
+    -26.6784781493207,
+    100.85271954281777
+   ]
+  },
+  {
+   "name": "wire_phase_1",
+   "color": "#2a2a2a",
+   "material": "silicone_wire",
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "printed": false,
+   "group": "wires",
+   "label": null,
+   "center": [
+    17.447927059857943,
+    -23.478485164901898,
+    100.8527195428178
+   ]
+  },
+  {
+   "name": "wire_phase_2",
+   "color": "#3a3a3a",
+   "material": "silicone_wire",
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "printed": false,
+   "group": "wires",
+   "label": null,
+   "center": [
+    17.447927059857914,
+    -20.2784781493222,
+    100.8527195428178
+   ]
+  },
+  {
+   "name": "cable_thrust_cell",
+   "color": "#8a8f96",
+   "material": "cable",
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "printed": false,
+   "group": "wires",
+   "label": null,
+   "center": [
+    73.33716754712586,
+    -2.8526402883820925,
+    76.22537680092384
+   ]
+  },
+  {
+   "name": "cable_torque_cell",
+   "color": "#8a8f96",
+   "material": "cable",
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "printed": false,
+   "group": "wires",
+   "label": null,
+   "center": [
+    93.91828925054729,
+    45.128748360577035,
+    108.25720778050714
+   ]
+  }
+ ]
+}

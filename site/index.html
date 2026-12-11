@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ThrustLab: стенд для FPV-моторів</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;700;800&display=swap">
+<style>
+/* VOICE: a confident hardware-startup spec sheet, written for contest judges and the team.
+   IDEA: the product's own datasheet: orange anodised parts on graphite, numbers set like an instrument readout.
+   PICTURE: the photoreal render and a live, rotatable 3D model of the stand itself.
+   COLOUR and TYPE: graphite ground, warm white paper bands, ThrustLab orange accent; Onest throughout.
+   LAYOUT: full-bleed hero picture with key figures, then bands: 3D, assembly, form answers, comparison, BOM, plan. */
+:root{color-scheme:light dark;--bg:light-dark(#f6f5f2,#14161a);--paper:light-dark(#ffffff,#1c1f25);--ink:light-dark(#1b1d22,#eceef2);--mute:light-dark(#5f646e,#a2a8b3);--line:light-dark(#e3e1dc,#2c3038);--or:#e8560c;--or2:light-dark(#fff1e8,#3a2418);--gr:#23262d}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+img{max-width:100%;height:auto}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Onest,system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(28px,4vw,64px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+h1{font-size:clamp(32px,4vw,48px);line-height:1.05;margin:0 0 14px;text-wrap:balance;font-weight:800}
+h2{font-size:clamp(26px,3vw,34px);line-height:1.1;margin:0 0 10px;text-wrap:balance;font-weight:800}
+h3{font-size:19px;margin:0 0 6px}
+p{max-width:70ch}
+.lead{font-size:18px;color:var(--mute)}
+.hero{background:var(--gr);color:#f3f4f6;padding-bottom:0}
+.hero .lead{color:#b9bec8}
+.hero-grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(16px,3vw,40px);align-items:center}
+.hero img{width:100%;display:block;border-radius:18px}
+.figs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:22px 0 clamp(28px,4vw,56px)}
+.fig1{background:#2d3139;border-radius:14px;padding:14px}
+.fig1 b{display:block;font-size:clamp(22px,2.4vw,30px);color:var(--or);line-height:1.1;white-space:nowrap}
+.fig1 span{font-size:13px;color:#b9bec8}
+.nav{display:flex;gap:6px;overflow-x:auto;padding:10px max(5vw,16px);background:var(--paper);border-bottom:1px solid var(--line)}
+.nav a{flex:none;color:var(--ink);text-decoration:none;padding:8px 12px;border-radius:999px;font-size:14px}
+.nav a:hover,.nav a:focus-visible{background:var(--or2);outline:none}
+@media(min-width:900px){.nav{position:sticky;top:0;z-index:5}}
+html{scroll-padding-top:72px}
+.mv{width:100%;height:clamp(340px,55vw,620px);background:radial-gradient(circle at 50% 40%,light-dark(#ffffff,#2a2e36),light-dark(#e9e7e2,#15171b));border-radius:18px;display:block}
+.hint{font-size:13px;color:var(--mute);margin-top:8px}
+.gal{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:6px}
+.gal figure{flex:0 0 min(100%,920px);margin:0;scroll-snap-align:start}
+.gal img{width:100%;border-radius:14px;display:block;background:#eee}
+.gal figcaption{font-size:14px;color:var(--mute);margin-top:6px}
+.galbtn{display:flex;gap:8px;margin-top:10px}
+button{font:inherit;font-size:15px;min-height:44px;padding:8px 16px;border-radius:10px;border:1px solid var(--line);background:var(--paper);color:var(--ink);cursor:pointer}
+button:focus-visible{outline:3px solid var(--or);outline-offset:2px}
+button.pri{background:var(--or);border-color:var(--or);color:#fff}
+.exploded img{width:100%;border-radius:14px;display:block}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:18px 20px;margin:0 0 14px}
+.qa h3{display:flex;justify-content:space-between;gap:10px;align-items:center}
+.qa .ans{white-space:pre-line}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{background:var(--or2);border-radius:999px;padding:6px 12px;font-size:14px}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:13px;color:var(--mute);font-weight:500}
+td.n,th.n{text-align:right;white-space:nowrap}
+tr.tot td{font-weight:700;border-top:2px solid var(--ink)}
+.us{background:var(--or2)}
+.bar{height:10px;border-radius:5px;background:var(--or)}
+.costrow{display:grid;grid-template-columns:150px minmax(0,1fr) 80px;gap:10px;align-items:center;margin:8px 0;font-size:15px}
+.costrow b{text-align:right;white-space:nowrap}
+.status li{margin:4px 0}
+pre,.scroll{overflow-x:auto}
+footer{color:var(--mute);font-size:14px}
+@media(max-width:820px){.hero-grid{grid-template-columns:minmax(0,1fr)}.two{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.figs{grid-template-columns:minmax(0,1fr)}.costrow{grid-template-columns:100px minmax(0,1fr) 64px}table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mute)}.stack td:empty{display:none}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<header class="band hero">
+ <div class="wrap hero-grid">
+  <div>
+   <h1>ThrustLab: стенд, що перевіряє FPV-мотор за дві хвилини</h1>
+   <p class="lead">Вертикальний стенд: мотор стоїть прямо на тензодатчику і тисне вниз, у стіл. Тяга, струм, напруга, оберти, температура і вібрація на одному телефоні. Компоненти коштують $101, а професійний аналог продають за $1075.</p>
+   <div class="figs">
+    <div class="fig1"><b>$101</b><span>компоненти одного стенда</span></div>
+    <div class="fig1"><b>6</b><span>величин одночасно, 80 разів/с</span></div>
+    <div class="fig1"><b>$146</b><span>увесь MVP (графа «до $250»)</span></div>
+   </div>
+  </div>
+  <img src="img/v2_01_assembled.jpg" alt="Рендер вертикального стенда ThrustLab: стійка, тензодатчик, мотор з пропелером і кільцем-захистом" width="1800" height="1300">
+ </div>
+</header>
+
+<nav class="nav scroll" aria-label="Розділи">
+ <a href="#model">3D-модель</a><a href="#assembly">Збирання</a><a href="#compare">Порівняння</a><a href="#bom">Компоненти</a><a href="#plan">План</a><a href="#pitch">Пітч</a><a href="#status">Що готово</a>
+</nav>
+
+<section class="band" id="model"><div class="wrap">
+ <h2>Покрутіть стенд у 3D</h2>
+ <p>Це та сама параметрична модель, з якої зроблено рендери і файли для 3D-друку.</p>
+ <model-viewer class="mv" src="model/thrustlab_v2.gltf.json" alt="Інтерактивна 3D-модель ThrustLab" camera-controls touch-action="pan-y" auto-rotate auto-rotate-delay="1500" rotation-per-second="18deg" shadow-intensity="0.8" exposure="1.05" camera-orbit="-35deg 70deg auto" environment-image="neutral"></model-viewer>
+ <p class="hint">Тягніть, щоб обертати; щипок або коліщатко, щоб наблизити. Модель завантажується кілька секунд (1 МБ).</p>
+</div></section>
+
+<section class="band" id="assembly" style="background:var(--paper)"><div class="wrap">
+ <h2>Як він збирається</h2>
+ <p>Мотор стоїть на перехіднику прямо на вільному кінці тензодатчика 5 кг. Пропелер дує вгору, тож мотор тисне вниз, у стіл: саме в тому напрямку, на який розрахований балковий тензодатчик. Немає валів, підшипників і важелів, а отже немає їхнього тертя й люфту. Калібрування: поклали гирю на перехідник — готово. Пропелер стоїть на висоті 1,5 свого діаметра над столом (для 7"), тому стіл не спотворює потік. Кільце навколо пропелера захищає руки.</p>
+ <div class="exploded"><img src="img/v2_02_exploded.jpg" alt="Розібраний вигляд вертикального стенда з пронумерованими деталями" width="2336" height="1400" loading="lazy"></div>
+ <h3 style="margin-top:28px">Інші ракурси</h3>
+ <div class="gal" id="gal">
+  <figure><img src="img/v2_03_front.jpg" alt="Вигляд спереду" loading="lazy" width="1800" height="1300"><figcaption>Спереду: стійка 2020, тримач датчика, перехідник мотора (кріплення 9–30,5 мм), кільце-захист.</figcaption></figure>
+ </div>
+ <div class="galbtn"><button id="prev" aria-label="Попередній ракурс">← Назад</button><button id="next" aria-label="Наступний ракурс">Далі →</button></div>
+</div></section>
+
+<div id="qa" hidden></div>
+
+<section class="band" id="compare" style="background:var(--paper)"><div class="wrap">
+ <h2>Головне, що вміє професійний стенд, за десяту частину ціни</h2>
+ <div class="scroll"><table class="stack">
+  <thead><tr><th>Що вміє</th><th>Mayatech MT5</th><th>Tyto Series 1585</th><th class="us">ThrustLab</th></tr></thead>
+  <tbody id="cmp"></tbody>
+ </table></div>
+ <p class="hint">Ціни: Mayatech MT5 на Banggood ($57.99), Tyto Series 1585 на сайті виробника ($1075, на 9 грудня 2026 розпродано).</p>
+</div></section>
+
+<section class="band" id="bom"><div class="wrap">
+ <h2>Компоненти: $101 за стенд, $146 за весь MVP</h2>
+ <div class="two">
+  <div class="card"><h3>Куди йдуть гроші MVP</h3><div id="costbars"></div></div>
+  <div class="card"><h3>Ключові характеристики</h3><table><tbody id="spec"></tbody></table></div>
+ </div>
+ <div class="scroll"><table class="stack">
+  <thead><tr><th>Компонент</th><th class="n">К-сть</th><th class="n">Ціна, $</th><th class="n">Сума, $</th><th>Де купити</th></tr></thead>
+  <tbody id="bomt"></tbody>
+ </table></div>
+ <p class="hint">Ціни орієнтовні (AliExpress і українські FPV-магазини, грудень 2026). 3D-принтери й паяльники в команди вже є, тому вони в бюджет не входять.</p>
+</div></section>
+
+<section class="band" id="plan" style="background:var(--paper)"><div class="wrap">
+ <h2>План реалізації на п'ять місяців</h2>
+ <div class="scroll"><table class="stack"><thead><tr><th>Етап</th><th>Коли</th><th>Результат</th></tr></thead><tbody id="plant"></tbody></table></div>
+</div></section>
+
+<section class="band" id="pitch"><div class="wrap">
+ <h2>Пітч на 60 секунд</h2>
+ <div class="card"><div class="ans" id="pitchtxt">Щомісяця в Україні збирають десятки тисяч FPV-дронів. Кожен із них живе або падає через мотори й пропелери, але перевіряють їх найчастіше на слух. Професійний стенд тяги коштує понад тисячу доларів і його не купиш, а дешеві тестери показують лише одну цифру.
+
+Ми зробили ThrustLab — стенд за $101 у компонентах, який за хвилину приймає будь-який мотор від 1103 до 2810 і вимірює тягу, струм, напругу, оберти, температуру та вібрацію. Мотор просто тисне вниз на тензодатчик, без важелів і підшипників, тому стенд простий і точний. Одна кнопка на телефоні запускає авто-тест, і за дві хвилини ви маєте повний паспорт мотора: криві тяги та ефективності і вердикт PASS або FAIL проти еталона.
+
+Для майстерень це вхідний контроль і правильний пропелер під кожне навантаження, для виробників моторів — контроль партій, для шкіл — лабораторія фізики на реальному обладнанні. Механіку друкуємо самі, код пишемо самі, і все буде відкритим. Нам потрібно $146, щоб за п'ять місяців зібрати, відкалібрувати й випробувати стенд у трьох майстернях.</div></div>
+</div></section>
+
+<section class="band" id="status" style="background:var(--paper)"><div class="wrap">
+ <h2>Що вже готово</h2>
+ <ul class="status">
+  <li>Параметрична 3D-модель (CadQuery), STEP-збірка, STL і STEP усіх друкованих деталей.</li>
+  <li>Рендери зібраного стенда, розібраний вигляд з підписами, інтерактивна 3D-модель.</li>
+  <li>Прошивка ESP32-S3: DShot600, телеметрія ESC, тензодатчик тяги (і опційний датчик моменту), INA226, ІЧ-термометр, акселерометр, авто-тест, веб-інтерфейс, CSV, захисти.</li>
+  <li>Перелік компонентів з цінами, тексти заявки, пітч, план.</li>
+ </ul>
+ <footer>ThrustLab · заявка на конкурс TechExplorers, грудень 2026</footer>
+</div></section>
+
+<script type="module" src="https://unpkg.com/@google/model-viewer@3.5.0/dist/model-viewer.min.js"></script>
+<script>
+{
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const QA=[
+ ['Назва стартапу','ThrustLab: доступний стенд для тестування FPV-моторів і пропелерів'],
+ ['Напрямок (галочки)','Дрони та безпілотні системи\nЕлектроніка та розумні пристрої\nПрограмування\n3D-моделювання / друк\nІнженерія / механіка'],
+ ['Яку проблему вирішує ваш проєкт і кому він допоможе?',`В Україні щомісяця збирають десятки тисяч FPV-дронів у майстернях, волонтерських осередках і навіть у школах. Мотори й пропелери надходять від різних постачальників, і якість партій дуже різна. Трапляються браковані мотори з погнутим валом, зношеними підшипниками чи слабкими магнітами. Пропелер під вагу корисного навантаження часто підбирають "на око". У результаті дрон не долітає до цілі, перегріває мотори або падає, і це помічають уже в полі.
+
+Перевірити мотор об'єктивно можна тільки на стенді тяги. Професійний стенд (Tyto Robotics Series 1585) коштує близько $1075 і часто його немає в наявності. Дешеві тестери за $60 показують лише тягу і потужність, без обертів, температури, вібрації та запису даних, тому для серйозного контролю якості не годяться.
+
+Кому допоможе:
+- майстерням і волонтерам, що збирають FPV-дрони: вхідний контроль моторів і підбір найкращого пропелера під конкретну вагу;
+- українським виробникам моторів: швидкий контроль якості кожної партії;
+- школам, гурткам і університетам: лабораторні роботи з фізики й аеродинаміки на реальному обладнанні;
+- FPV-пілотам-аматорам: чесне порівняння моторів замість реклами.`],
+ ['Як працює ваш проєкт?',`ThrustLab — настільний стенд. Мотор з пропелером ставиться за хвилину на універсальну плиту: кріплення 9–30,5 мм, мотори від 1103 до 2810, пропелери до 10 дюймів.
+
+Стенд вертикальний: мотор стоїть прямо на кінці тензодатчика 5 кг, пропелер дує вгору, а мотор тисне вниз, у стіл. Немає ні важелів, ні підшипників, ні валів, тож немає їхнього тертя й люфту, а для калібрування досить покласти на перехідник мотора гирю. Пропелер стоїть на висоті понад один свій діаметр над столом, тому стіл не спотворює потік. Струм і напругу вимірює модуль INA226 зі шунтом 100 А, оберти передає телеметрія регулятора (ESC на прошивці AM32). Температуру мотора вимірює безконтактний ІЧ-термометр, вібрацію — акселерометр. Усі дані зчитує мікроконтролер ESP32-S3 80 разів на секунду.
+
+Стенд роздає власний Wi-Fi. На телефоні відкривається сторінка з живими графіками, ручним газом і кнопкою "Авто-тест". Авто-тест сам проходить газ від 0 до 100 % кроками по 5 %, усереднює кожен крок і будує криві тяги, струму, обертів і ефективності (г/Вт) — головної цифри для вибору мотора і пропелера. Результат зберігається у CSV для Excel. Режим контролю якості порівнює мотор з еталонною кривою і показує PASS або FAIL, а підвищена вібрація підказує про погнутий вал чи незбалансований пропелер.
+
+Безпека: кільце-захист навколо пропелера, апаратна кнопка STOP, ключ ARM проти випадкового запуску, автоматична зупинка при перевищенні струму, тяги, температури чи вібрації, а також при втраті зв'язку з телефоном.
+
+Механіку друкуємо на 3D-принтері з PETG, стійка — один відрізок алюмінієвого профілю 2020. Компоненти одного стенда коштують приблизно $101. Це в 10 разів дешевше за професійний аналог, а вимірює стенд більше, ніж дешеві тестери. Конструкція і код будуть відкриті, тож будь-яка майстерня зможе зібрати стенд сама.`],
+ ['Стадія проєкту','3D-модель / схема / код'],
+ ['Що вам потрібно для реалізації?',`- Кошти на компоненти: тензодатчик, ESP32, датчики струму, температури й вібрації, калібрувальні гирі. Мотори, пропелери й регулятори для тестів у команди є.
+- Консультація інженера з калібрування тензодатчиків.
+- 2–3 дронові майстерні для пілотних випробувань.`],
+ ['Бюджет','до $250']
+];
+document.getElementById('qa').innerHTML=QA.map((q,i)=>`<div class="card qa"><h3><span>${esc(q[0])}</span><button data-copy="a${i}">Копіювати</button></h3><div class="ans" id="a${i}">${esc(q[1])}</div></div>`).join('');
+
+const CMP=[
+ ['Ціна','$58','$1075','≈ $101 у компонентах'],
+ ['Тяга','до 5 кг','до 5 кг','до 5 кг'],
+ ['Момент і ККД мотора','ні','так, до 2 Н·м','ні (опційно другим датчиком), є г/Вт'],
+ ['Оберти','ні','так, оптичний датчик і eRPM','так, телеметрія ESC'],
+ ['Струм і напруга','так','до 55 А, 50 В','до 60 А, 36 В'],
+ ['Температура мотора','ні','так, 2 контактні зонди','так, безконтактно'],
+ ['Вібрація і виявлення браку','ні','не заявлено','так, PASS/FAIL'],
+ ['Авто-тест і запис даних','ні','так, програма для ПК','так, телефон через Wi-Fi'],
+ ['Відкритий код і ремонт своїми силами','ні','ні','так'],
+ ['Наявність в Україні','так','розпродано, під замовлення','збираємо самі']];
+document.getElementById('cmp').innerHTML=CMP.map(r=>`<tr><td>${esc(r[0])}</td><td>${esc(r[1])}</td><td>${esc(r[2])}</td><td class="us"><b>${esc(r[3])}</b></td></tr>`).join('');
+
+const BOM=[
+ ['Тензодатчик 5 кг (тяга, вертикально)',1,4,'AliExpress / магазини UA'],['АЦП HX711, режим 80 Гц',1,2.5,'AliExpress'],
+ ['Модуль INA226 (струм/напруга)',1,3,'AliExpress'],['Шунт 100 А / 75 мВ',1,6,'AliExpress'],
+ ['ІЧ-термометр MLX90614',1,8,'AliExpress'],['Акселерометр ADXL345',1,3,'AliExpress'],['ESP32-S3 DevKitC-1 N16R8',1,9,'AliExpress'],
+ ['ESC з телеметрією обертів (BDShot)',1,0,'є в команди'],['OLED 1.3" SH1106',1,4,'AliExpress'],['Енкодер EC11 з ручкою',1,1.5,'AliExpress'],
+ ['Аварійна кнопка 22 мм',1,4,'AliExpress / Епіцентр'],['Тумблер ARM',1,2,'AliExpress'],['DC-DC 5 В (MP1584)',1,1.5,'AliExpress'],
+ ['Макетна плата, роз\'єми JST',1,6,'місцеві магазини'],['Роз\'єми XT60, пари',3,1,'FPV-магазини UA'],['Силіконовий дріт 12 AWG',1,5,'FPV-магазини UA'],
+ ['Конденсатор 1000 мкФ 35 В',1,1.5,'місцеві магазини'],['Профіль 2020 × 200 мм (стійка)',1,3,'місцеві магазини'],
+ ['Гвинти M3/M5, T-гайки, вставки',1,8,'місцеві магазини'],['PETG-пластик (≈400 г)',1,8,'місцеві магазини'],
+ ['Гумові ніжки і 2 струбцини',1,8,'місцеві магазини'],['Калібрувальні гирі 0,5 + 1 кг',1,10,'AliExpress']];
+let tot=0;
+const rows=BOM.map(r=>{const s=r[1]*r[2];tot+=s;return `<tr><td>${esc(r[0])}</td><td class="n">${r[1]}</td><td class="n">${r[2].toFixed(2)}</td><td class="n">${s.toFixed(2)}</td><td>${esc(r[3])}</td></tr>`});
+rows.push(`<tr class="tot"><td>Один стенд</td><td></td><td></td><td class="n">${tot.toFixed(2)}</td><td></td></tr>`);
+document.getElementById('bomt').innerHTML=rows.join('');
+
+const COST=[['Перший стенд',tot],['Запасні датчики',15],['Друга ітерація пластику',10],['Доставка і резерв',20]];
+const max=Math.max(...COST.map(c=>c[1])),sum=COST.reduce((a,c)=>a+c[1],0);
+document.getElementById('costbars').innerHTML=COST.map(c=>`<div class="costrow"><span>${esc(c[0])}</span><div class="bar" style="width:${(c[1]/max*100).toFixed(1)}%"></div><b>$${Math.round(c[1])}</b></div>`).join('')+`<div class="costrow" style="border-top:1px solid var(--line);padding-top:8px"><span><b>Разом</b></span><span></span><b>$${Math.round(sum)}</b></div>`;
+
+const SPEC=[['Тяга','0–5 кг, крок 1 г, похибка ≤ 1 %'],['Схема','вертикальна, тяга вниз у стіл'],['Струм / напруга','0–60 А, до 36 В (2–8S)'],['Оберти','до 60 000 RPM'],['Частота вимірів','80 Гц'],['Мотори','1103…2810, кріплення 9–30,5 мм'],['Пропелери','до 10"'],['Інтерфейс','Wi-Fi на телефоні, OLED, CSV']];
+document.getElementById('spec').innerHTML=SPEC.map(s=>`<tr><th>${esc(s[0])}</th><td>${esc(s[1])}</td></tr>`).join('');
+
+const PLAN=[['1. Закупівля компонентів','грудень 2026','усе за списком замовлено'],['2. Друк і збирання стенда, прошивка','січень 2027','стенд крутить мотор і записує дані'],['3. Калібрування і перевірка точності','лютий 2027','похибка тяги ≤ 1 %, струму ≤ 2 %: перевірка гирями прямо на перехіднику'],['4. Пілот у 2–3 майстернях, режим контролю якості','березень 2027','відгуки і база кривих моторів'],['5. Відкритий реліз','квітень 2027','інструкція, комплект для майстерень, опційний датчик моменту']];
+document.getElementById('plant').innerHTML=PLAN.map(p=>`<tr><td>${esc(p[0])}</td><td style="white-space:nowrap">${esc(p[1])}</td><td>${esc(p[2])}</td></tr>`).join('');
+
+document.addEventListener('click',async e=>{const b=e.target.closest('[data-copy]');if(!b)return;const t=document.getElementById(b.dataset.copy).textContent;const old=b.textContent;try{await navigator.clipboard.writeText(t);b.textContent='Скопійовано'}catch(err){b.textContent='Виділіть текст вручну'}setTimeout(()=>b.textContent=old,1800)});
+
+const gal=document.getElementById('gal');
+const go=d=>{const w=gal.querySelector('figure').getBoundingClientRect().width+14;gal.scrollBy({left:d*w,behavior:'smooth'})};
+document.getElementById('prev').onclick=()=>go(-1);document.getElementById('next').onclick=()=>go(1);
+gal.tabIndex=0;gal.addEventListener('keydown',e=>{if(e.key==='ArrowRight')go(1);if(e.key==='ArrowLeft')go(-1)});
+}
+</script>
+</body>
+</html>

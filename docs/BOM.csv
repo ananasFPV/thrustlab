@@ -1,0 +1,28 @@
+group,item,qty,unit_usd,total_usd,where,note
+Sensors,Bar load cell 5 kg (80x12.7x12.7 mm) - thrust (vertical),1,4,4,AliExpress / ua shops,TAL220-type; motor sits directly on the free end
+Sensors,HX711 24-bit ADC module (80 Hz mode),1,2.5,2.5,AliExpress,RATE pin to VCC for 80 SPS
+Sensors,INA226 current/voltage module,1,3,3,AliExpress,I2C; 36 V max bus
+Sensors,Current shunt 100 A / 75 mV,1,6,6,AliExpress,FL-2 type
+Sensors,MLX90614 IR thermometer (motor temp),1,8,8,AliExpress,
+Sensors,ADXL345 accelerometer (vibration),1,3,3,AliExpress,on the motor adapter
+Control,ESP32-S3 DevKitC-1 N16R8,1,9,9,AliExpress,Wi-Fi + web UI + DShot via RMT
+Control,ESC with bidirectional DShot (BLHeli32 / AM32 / Bluejay),1,0,0,team stock,RPM from ESC telemetry
+Control,OLED 1.3 in SH1106 I2C,1,4,4,AliExpress,
+Control,Rotary encoder EC11 + knob,1,1.5,1.5,AliExpress,
+Control,E-stop mushroom button 22 mm,1,4,4,AliExpress / Epicentr,cuts throttle in hardware
+Control,Arm toggle switch,1,2,2,AliExpress,
+Control,DC-DC buck 6S -> 5 V (MP1584),1,1.5,1.5,AliExpress,
+Control,Perfboard + headers + JST connectors,1,6,6,local,no custom PCB
+Power,XT60 pairs,3,1,3,FPV shops UA,
+Power,Silicone wire 12 AWG red+black 1 m,1,5,5,FPV shops UA,
+Power,Low-ESR capacitor 1000 uF 35 V,1,1.5,1.5,local,
+Mechanics,Aluminium extrusion 2020 x 200 mm (column),1,3,3,local / AliExpress,
+Mechanics,Screws M3/M5 + T-nuts + heat-set inserts,1,8,8,local,
+Mechanics,PETG filament (approx 400 g: base / holder / adapter / guard ring),1,8,8,local,team has 3D printers
+Mechanics,Rubber feet + 2 C-clamps to the table,1,8,8,local,
+Calibration,Calibration weights 500 g + 1 kg,1,10,10,AliExpress,placed directly on the motor adapter
+UNIT TOTAL,,,,101,,cost of one stand in components (no bearings / shaft / torque cell any more)
+MVP,Spare sensors (load cell + HX711 + ESP32),1,15,15,,
+MVP,Second iteration plastic,1,10,10,,
+MVP,Shipping + reserve,1,20,20,,
+MVP TOTAL,,,,146,,"motors, props and ESC from team stock; accuracy checked with calibration weights"

@@ -1,0 +1,3 @@
+cad/out/parts/
+*.pyc
+.pio/

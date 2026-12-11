@@ -1,0 +1,451 @@
+{
+ "params": {
+  "base": [
+   240.0,
+   160.0,
+   10.0
+  ],
+  "col_x": -92.0,
+  "col_top": 200.0,
+  "cell_len": 80.0,
+  "cell_w": 12.7,
+  "cell_z": 212.0,
+  "prop_d": 177.8,
+  "guard_clear": 25.0
+ },
+ "prop_height_mm": 266.35,
+ "parts": [
+  {
+   "name": "base",
+   "color": "#ff6a13",
+   "label": "Основа PETG (кріпиться до столу струбцинами)",
+   "explode": [
+    0,
+    0,
+    -60
+   ],
+   "printed": true,
+   "opacity": 1.0
+  },
+  {
+   "name": "foot_-120_0",
+   "color": "#1b1b1b",
+   "label": "Гумові ніжки",
+   "explode": [
+    0,
+    0,
+    -80
+   ],
+   "printed": false,
+   "opacity": 1.0
+  },
+  {
+   "name": "foot_90_-65",
+   "color": "#1b1b1b",
+   "label": "Гумові ніжки",
+   "explode": [
+    0,
+    0,
+    -80
+   ],
+   "printed": false,
+   "opacity": 1.0
+  },
+  {
+   "name": "foot_90_65",
+   "color": "#1b1b1b",
+   "label": "Гумові ніжки",
+   "explode": [
+    0,
+    0,
+    -80
+   ],
+   "printed": false,
+   "opacity": 1.0
+  },
+  {
+   "name": "foot_-90_-65",
+   "color": "#1b1b1b",
+   "label": "Гумові ніжки",
+   "explode": [
+    0,
+    0,
+    -80
+   ],
+   "printed": false,
+   "opacity": 1.0
+  },
+  {
+   "name": "column",
+   "color": "#c9ccd1",
+   "label": "Стійка: профіль 2020 × 200 мм",
+   "explode": [
+    -70,
+    0,
+    0
+   ],
+   "printed": false,
+   "opacity": 1.0
+  },
+  {
+   "name": "gusset_0",
+   "color": "#ff6a13",
+   "label": "Косинки стійки PETG",
+   "explode": [
+    -70,
+    0,
+    -30
+   ],
+   "printed": true,
+   "opacity": 1.0
+  },
+  {
+   "name": "gusset_180",
+   "color": "#ff6a13",
+   "label": "Косинки стійки PETG",
+   "explode": [
+    -70,
+    0,
+    -30
+   ],
+   "printed": true,
+   "opacity": 1.0
+  },
+  {
+   "name": "top_block",
+   "color": "#ff6a13",
+   "label": "Тримач датчика PETG (фіксований кінець)",
+   "explode": [
+    -60,
+    0,
+    30
+   ],
+   "printed": true,
+   "opacity": 1.0
+  },
+  {
+   "name": "load_cell",
+   "color": "#b8bcc2",
+   "label": "Тензодатчик 5 кг (вимір тяги)",
+   "explode": [
+    0,
+    0,
+    40
+   ],
+   "printed": false,
+   "opacity": 1.0
+  },
+  {
+   "name": "cell_gauge",
+   "color": "#f1eee2",
+   "label": null,
+   "explode": [
+    0,
+    0,
+    40
+   ],
+   "printed": false,
+   "opacity": 1.0
+  },
+  {
+   "name": "screw_fix_-56",
+   "color": "#1b1b1b",
+   "label": "Гвинти M5",
+   "explode": [
+    -60,
+    0,
+    70
+   ],
+   "printed": false,
+   "opacity": 1.0
+  },
+  {
+   "name": "screw_fix_-41",
+   "color": "#1b1b1b",
+   "label": "Гвинти M5",
+   "explode": [
+    -60,
+    0,
+    70
+   ],
+   "printed": false,
+   "opacity": 1.0
+  },
+  {
+   "name": "motor_adapter",
+   "color": "#2b2f36",
+   "label": "Перехідник мотора PETG (сюди ж кладуть гирі для калібрування)",
+   "explode": [
+    0,
+    0,
+    70
+   ],
+   "printed": true,
+   "opacity": 1.0
+  },
+  {
+   "name": "accel",
+   "color": "#1d6fd1",
+   "label": "Акселерометр ADXL345 (вібрація)",
+   "explode": [
+    0,
+    0,
+    75
+   ],
+   "printed": false,
+   "opacity": 1.0
+  },
+  {
+   "name": "motor_base",
+   "color": "#30333a",
+   "label": "Мотор, що тестується",
+   "explode": [
+    0,
+    0,
+    90
+   ],
+   "printed": false,
+   "opacity": 1.0
+  },
+  {
+   "name": "motor_bell",
+   "color": "#202226",
+   "label": "Мотор, що тестується",
+   "explode": [
+    0,
+    0,
+    90
+   ],
+   "printed": false,
+   "opacity": 1.0
+  },
+  {
+   "name": "motor_stator",
+   "color": "#b87333",
+   "label": null,
+   "explode": [
+    0,
+    0,
+    90
+   ],
+   "printed": false,
+   "opacity": 1.0
+  },
+  {
+   "name": "motor_shaft",
+   "color": "#e6e8eb",
+   "label": null,
+   "explode": [
+    0,
+    0,
+    90
+   ],
+   "printed": false,
+   "opacity": 1.0
+  },
+  {
+   "name": "motor_ring",
+   "color": "#1fb5c9",
+   "label": null,
+   "explode": [
+    0,
+    0,
+    90
+   ],
+   "printed": false,
+   "opacity": 1.0
+  },
+  {
+   "name": "propeller",
+   "color": "#39414d",
+   "label": "Пропелер (дує вгору, мотор тисне в стіл)",
+   "explode": [
+    0,
+    0,
+    125
+   ],
+   "printed": false,
+   "opacity": 1.0
+  },
+  {
+   "name": "prop_nut",
+   "color": "#1fb5c9",
+   "label": null,
+   "explode": [
+    0,
+    0,
+    135
+   ],
+   "printed": false,
+   "opacity": 1.0
+  },
+  {
+   "name": "guard",
+   "color": "#ff6a13",
+   "label": "Кільце-захист пропелера PETG",
+   "explode": [
+    0,
+    0,
+    150
+   ],
+   "printed": true,
+   "opacity": 1.0
+  },
+  {
+   "name": "mlx_bracket",
+   "color": "#2b2f36",
+   "label": null,
+   "explode": [
+    -30,
+    40,
+    30
+   ],
+   "printed": true,
+   "opacity": 1.0
+  },
+  {
+   "name": "mlx",
+   "color": "#3b8f4f",
+   "label": "ІЧ-термометр MLX90614 (температура мотора)",
+   "explode": [
+    -30,
+    40,
+    30
+   ],
+   "printed": false,
+   "opacity": 1.0
+  },
+  {
+   "name": "ebox",
+   "color": "#2b2f36",
+   "label": "Блок електроніки: ESP32-S3, HX711, INA226",
+   "explode": [
+    60,
+    -60,
+    0
+   ],
+   "printed": true,
+   "opacity": 1.0
+  },
+  {
+   "name": "ebox_lid",
+   "color": "#ff6a13",
+   "label": null,
+   "explode": [
+    60,
+    -60,
+    50
+   ],
+   "printed": true,
+   "opacity": 1.0
+  },
+  {
+   "name": "oled",
+   "color": "#0b1a2a",
+   "label": "OLED 1.3\" + енкодер",
+   "explode": [
+    60,
+    -60,
+    55
+   ],
+   "printed": false,
+   "opacity": 1.0
+  },
+  {
+   "name": "knob",
+   "color": "#1b1b1b",
+   "label": "OLED 1.3\" + енкодер",
+   "explode": [
+    60,
+    -60,
+    60
+   ],
+   "printed": false,
+   "opacity": 1.0
+  },
+  {
+   "name": "estop",
+   "color": "#d9261c",
+   "label": "Аварійна кнопка STOP (апаратно глушить газ)",
+   "explode": [
+    60,
+    -60,
+    65
+   ],
+   "printed": false,
+   "opacity": 1.0
+  },
+  {
+   "name": "arm",
+   "color": "#c9ccd1",
+   "label": "Тумблер ARM",
+   "explode": [
+    60,
+    -60,
+    60
+   ],
+   "printed": false,
+   "opacity": 1.0
+  },
+  {
+   "name": "esc",
+   "color": "#1b1b1b",
+   "label": "ESC команди (DShot + телеметрія обертів)",
+   "explode": [
+    0,
+    60,
+    20
+   ],
+   "printed": false,
+   "opacity": 1.0
+  },
+  {
+   "name": "esc_label",
+   "color": "#1fb5c9",
+   "label": null,
+   "explode": [
+    0,
+    60,
+    20
+   ],
+   "printed": false,
+   "opacity": 1.0
+  },
+  {
+   "name": "shunt",
+   "color": "#b87333",
+   "label": "Шунт 100 А + XT60 (струм і напруга)",
+   "explode": [
+    40,
+    60,
+    20
+   ],
+   "printed": false,
+   "opacity": 1.0
+  },
+  {
+   "name": "xt60_2",
+   "color": "#e8c21c",
+   "label": null,
+   "explode": [
+    40,
+    60,
+    20
+   ],
+   "printed": false,
+   "opacity": 1.0
+  },
+  {
+   "name": "xt60_78",
+   "color": "#e8c21c",
+   "label": null,
+   "explode": [
+    40,
+    60,
+    20
+   ],
+   "printed": false,
+   "opacity": 1.0
+  }
+ ]
+}
